@@ -69,6 +69,9 @@ importers:
       mdast-util-directive:
         specifier: ^3.1.0
         version: 3.1.0
+      mdast-util-to-hast:
+        specifier: ^13.2.1
+        version: 13.2.1
       pagefind:
         specifier: ^1.5.2
         version: 1.5.2
