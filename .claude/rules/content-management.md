@@ -87,7 +87,7 @@ const blog = defineCollection({
 ## Markdown / GFM
 
 - Astro はデフォルトで GFM を適用（テーブル、タスクリスト、取り消し線、脚注）
-- コードブロックの構文ハイライトは Shiki 4（Astro 6 内蔵）
+- コードブロックの構文ハイライトは Shiki 4（Astro 7 内蔵）
 - 見出しアンカーは rehype-slug + rehype-autolink-headings で自動生成
 
 ## サポートする記法（Zenn / Qiita 互換ディレクティブ）

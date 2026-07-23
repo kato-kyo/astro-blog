@@ -15,6 +15,10 @@
  */
 import type { Paragraph, PhrasingContent, Root } from "mdast";
 import type { ContainerDirective } from "mdast-util-directive";
+// `hName` / `hProperties` を mdast の `Data` に追加する型拡張を読み込む。
+// Astro 6 では型グラフ経由で暗黙的に読み込まれていたが、Astro 7（satteri 既定）では
+// 読み込まれなくなったため、型拡張の出所である mdast-util-to-hast を明示的に import する。
+import type {} from "mdast-util-to-hast";
 import { visit } from "unist-util-visit";
 
 type MessageKind = "info" | "warn" | "alert";

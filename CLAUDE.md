@@ -31,7 +31,7 @@ astro-blog/              # public repo
 
 | 技術 | バージョン | 備考 |
 |------|-----------|------|
-| Astro | 6.x | フレームワーク |
+| Astro | 7.x | フレームワーク |
 | React | 19.x | インタラクティブ UI のみ。静的部分は Astro コンポーネント優先 |
 | TypeScript | 6.x | 言語 |
 | Zod | 4.x | **`astro/zod`** から import（`zod` ではない） |
